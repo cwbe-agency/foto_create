@@ -34,7 +34,7 @@ export default function About() {
               sizes="(max-width: 1024px) 90vw, 40vw"
               className="object-cover"
             />
-            <div className="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 w-[55%] aspect-square hidden sm:block">
+            {/* <div className="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 w-[55%] aspect-square hidden sm:block">
               <Image
                 src={ABOUT_IMAGE_SECONDARY}
                 alt="Behind the lens"
@@ -43,7 +43,7 @@ export default function About() {
                 className="object-cover"
               />
               <div className="absolute inset-0 ring-1 ring-ivory/20" />
-            </div>
+            </div> */}
           </motion.div>
 
           <div className="absolute -left-2 lg:-left-6 top-0 hidden md:flex flex-col items-center gap-3 text-ink/40">

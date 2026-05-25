@@ -33,9 +33,9 @@ export const NAV_LINKS = [
 ];
 
 export const HERO_IMAGES = [
-  "https://images.pexels.com/photos/36098369/pexels-photo-36098369.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1920",
-  "https://images.unsplash.com/photo-1722952934708-749c22eb2e58?crop=entropy&cs=srgb&fm=jpg&w=1920&q=85",
-  "https://images.unsplash.com/photo-1633104502699-b2ecf0fee294?crop=entropy&cs=srgb&fm=jpg&w=1920&q=85",
+  "/hero/hero1.jpg",
+  "/hero/hero2.jpg",
+  "/hero/hero3.jpg",
 ];
 
 export const PORTFOLIO_IMAGES = [
@@ -230,7 +230,7 @@ export const INSTAGRAM_TILES = [
 ];
 
 export const ABOUT_IMAGE =
-  "https://images.unsplash.com/photo-1549981832-2ba2ee913334?crop=entropy&cs=srgb&fm=jpg&w=1400&q=85";
+  "/about/about1.jpg";
 
 export const ABOUT_IMAGE_SECONDARY =
-  "https://images.unsplash.com/photo-1629756048377-09540f52caa1?crop=entropy&cs=srgb&fm=jpg&w=900&q=85";
+  "/about/about2.jpg";
