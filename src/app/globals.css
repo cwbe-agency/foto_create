@@ -141,3 +141,23 @@ html.lenis body {
 .btn-sweep:hover::before {
   transform: translateY(0);
 }
+
+/* Outline button hover sweep */
+.btn-sweep {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  --btn-sweep-fill: currentColor;
+}
+.btn-sweep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--btn-sweep-fill);
+  transform: translateY(101%);
+  transition: transform 0.55s cubic-bezier(0.77, 0, 0.18, 1);
+  z-index: -1;
+}
+.btn-sweep:hover::before {
+  transform: translateY(0);
+}

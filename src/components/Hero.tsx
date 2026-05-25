@@ -5,6 +5,7 @@ import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { HERO_IMAGES, STUDIO } from "@/lib/data";
 import { ArrowDown } from "lucide-react";
+import Button from "@/components/Button";
 
 export default function Hero() {
   const [idx, setIdx] = useState(0);
@@ -111,21 +112,31 @@ export default function Hero() {
             transition={{ duration: 1, delay: 1.9 }}
             className="mt-10 flex flex-col sm:flex-row items-start sm:items-center gap-4"
           >
-            <a
-              href="#portfolio"
-              data-testid="hero-cta-portfolio"
-              className="group relative inline-flex items-center justify-center px-8 py-4 bg-ivory text-charcoal text-[0.72rem] tracking-[0.28em] uppercase font-medium overflow-hidden btn-sweep hover:text-ivory transition-colors duration-500"
-              style={{ ["--tw-text-opacity" as never]: "1" }}
-            >
-              <span className="relative z-10">View Portfolio</span>
-            </a>
-            <a
-              href="#contact"
-              data-testid="hero-cta-contact"
-              className="group relative inline-flex items-center justify-center px-8 py-4 border border-ivory/70 text-ivory text-[0.72rem] tracking-[0.28em] uppercase font-medium btn-sweep hover:text-charcoal transition-colors duration-500"
-            >
-              <span className="relative z-10">Contact Us</span>
-            </a>
+           <Button
+            href="#portfolio"
+            data-testid="hero-cta-portfolio"
+            variant="solid"
+            fill="charcoal"
+            bgColor="bg-ivory"
+            textColor="text-charcoal"
+            hoverBgColor="hover:bg-charcoal"
+            hoverTextColor="hover:text-ivory"
+          >
+            View Portfolio
+          </Button>
+
+          <Button
+            href="#contact"
+            data-testid="hero-cta-contact"
+            variant="outline"
+            fill="ivory"
+            textColor="text-ivory"
+            hoverBgColor="hover:bg-ivory"
+            hoverTextColor="hover:text-charcoal"
+            className="border border-ivory/70"
+          >
+            Contact Us
+          </Button>
           </motion.div>
         </div>
 

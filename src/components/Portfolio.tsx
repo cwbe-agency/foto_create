@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { PORTFOLIO_IMAGES } from "@/lib/data";
 import clsx from "clsx";
+import Button from "@/components/Button";
 
 export default function Portfolio() {
   return (
@@ -90,15 +91,20 @@ export default function Portfolio() {
 
         {/* View more */}
         <div className="flex justify-center mt-14 md:mt-20">
-          <a
-            href={`https://www.instagram.com/fotocreate_studio/`}
-            target="_blank"
-            rel="noreferrer"
-            data-testid="portfolio-view-more"
-            className="inline-flex items-center px-9 py-4 border border-ink text-ink text-[0.72rem] tracking-[0.28em] uppercase font-medium btn-sweep hover:text-ivory transition-colors duration-500"
-          >
-            View the full archive
-          </a>
+          <Button
+          href="https://www.instagram.com/fotocreate_studio/"
+          target="_blank"
+          rel="noreferrer"
+          data-testid="portfolio-view-more"
+          variant="outline"
+          fill="ink"
+          textColor="text-ink"
+          hoverTextColor="hover:text-ivory"
+          hoverBgColor="hover:bg-ink"
+          className="border border-charcoal px-9 py-4"
+        >
+          View the full archive
+        </Button>
         </div>
       </div>
     </section>

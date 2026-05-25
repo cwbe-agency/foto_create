@@ -6,6 +6,7 @@ import { Menu, X } from "lucide-react";
 import Image from "next/image";
 import { NAV_LINKS, STUDIO } from "@/lib/data";
 import clsx from "clsx";
+import Button from "@/components/Button";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -85,18 +86,31 @@ export default function Navbar() {
 
           {/* CTA + mobile menu */}
           <div className="flex items-center gap-3">
-            <a
-              href="#contact"
-              data-testid="nav-cta-enquire"
-              className={clsx(
-                "hidden md:inline-flex items-center px-5 py-2.5 text-[0.72rem] tracking-[0.28em] uppercase border transition-all duration-500 btn-sweep",
-                scrolled
-                  ? "border-ink text-ink hover:text-ivory"
-                  : "border-ivory text-ivory hover:text-charcoal"
-              )}
-            >
-              Enquire
-            </a>
+          <Button
+            href="#contact"
+            data-testid="nav-cta-enquire"
+            variant="outline"
+            fill={scrolled ? "ink" : "ivory"}
+            textColor={scrolled ? "text-ink" : "text-ivory"}
+            hoverTextColor={
+              scrolled
+                ? "hover:text-ivory"
+                : "hover:text-charcoal"
+            }
+            hoverBgColor={
+              scrolled
+                ? "hover:bg-ink"
+                : "hover:bg-ivory"
+            }
+            className={clsx(
+              "hidden md:inline-flex items-center px-5 py-2.5 border transition-all duration-500",
+              scrolled
+                ? "border-charcoal"
+                : "border-ivory"
+            )}
+          >
+            Enquire
+          </Button>
 
             <button
               data-testid="mobile-menu-toggle"
