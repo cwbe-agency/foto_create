@@ -33,10 +33,11 @@ export const NAV_LINKS = [
 ];
 
 export const HERO_IMAGES = [
-  "/hero/hero1.jpg",
-  "/hero/hero2.jpg",
-  "/hero/hero3.jpg",
+  "https://images.pexels.com/photos/36098369/pexels-photo-36098369.jpeg?auto=compress&cs=tinysrgb&dpr=2&w=1920",
+  "https://images.unsplash.com/photo-1722952934708-749c22eb2e58?crop=entropy&cs=srgb&fm=jpg&w=1920&q=85",
+  "https://images.unsplash.com/photo-1633104502699-b2ecf0fee294?crop=entropy&cs=srgb&fm=jpg&w=1920&q=85",
 ];
+
 
 export const PORTFOLIO_IMAGES = [
   {
