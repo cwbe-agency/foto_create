@@ -40,15 +40,19 @@ export default function Navbar() {
             data-testid="nav-logo"
             className="flex items-center gap-3 group"
           >
-            <span className="relative w-9 h-9 md:w-10 md:h-10 shrink-0">
+            <span className="relative w-[40px] h-[40px] md:w-[60px] md:h-[60px] shrink-0">
               <Image
-                src={STUDIO.logoUrl}
-                alt="FOTO CREATE logo"
-                fill
-                sizes="40px"
-                className="object-contain"
-                priority
-              />
+              src={
+                scrolled
+                  ? "/logos/logo-dark.png"
+                  : "/logos/logo-light.png"
+              }
+              alt="FOTO CREATE logo"
+              fill
+              sizes="40px"
+              className="object-contain transition-all duration-500"
+              priority
+            />
             </span>
             <span
               className={clsx(
